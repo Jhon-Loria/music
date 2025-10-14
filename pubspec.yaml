@@ -29,6 +29,8 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   build_runner: ^2.6.0
   freezed: ^3.2.0
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.1
 
 flutter:
   uses-material-design: true
@@ -38,3 +40,27 @@ flutter:
     - assets/images/albums/
     - assets/images/artists/
     - assets/images/news/
+
+# ====================================================================
+# CONFIGURACIÓN DEL ÍCONO (flutter_launcher_icons)
+# ====================================================================
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/musica.png"
+
+# ====================================================================
+# CONFIGURACIÓN DEL SPLASH SCREEN (flutter_native_splash)
+# ====================================================================
+flutter_native_splash:
+  color: "#B8D4C8" # Verde pastel suave
+  image: "assets/images/musica.png"
+  android_gravity: center
+  ios_content_mode: center
+  web_image_mode: center
+  
+  android_12:
+    image: "assets/images/musica.png"
+    color: "#B8D4C8"
+    image_dark: "assets/images/musica.png"
+    color_dark: "#B8D4C8"
